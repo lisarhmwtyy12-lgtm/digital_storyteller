@@ -1,0 +1,22 @@
+# Konfigurasi rahasia
+config.php
+
+# Environment variables
+.env
+
+# Dependency
+vendor/
+
+# Cache
+cache/
+tmp/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
